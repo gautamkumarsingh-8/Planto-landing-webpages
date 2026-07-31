@@ -1,0 +1,27 @@
+@import "tailwindcss";
+
+:root {
+  /* Background */
+  --background: #0f1a12;
+  --surface: #18251b;
+  --card: #223126;
+
+  /* Primary */
+  --primary: #7ed957;
+  --primary-hover: #68c847;
+
+  /* Accent */
+  --accent: #a3e635;
+
+  /* Text */
+  --foreground: #ffffff;
+  --muted: #d1d5db;
+  --muted-foreground: #9ca3af;
+
+  /* Border */
+  --border: #2d4735;
+
+  /* Radius */
+  --radius: 1rem;
+}
+
